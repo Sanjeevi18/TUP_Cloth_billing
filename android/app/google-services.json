@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "207398020905",
+    "project_id": "billing-95335",
+    "storage_bucket": "billing-95335.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:207398020905:android:ae4631c2cb444af5d2b938",
+        "android_client_info": {
+          "package_name": "com.example.billing"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCATeVJE1BmJeM1QTmsqPERlwD-5KYlKUw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
